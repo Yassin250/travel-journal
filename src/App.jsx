@@ -8,6 +8,7 @@ import './App.css'
 function App() {
   const entryElements = data.map((entry) => {
     return (
+
       <Entry
 
         key={entry.id}
@@ -24,18 +25,6 @@ function App() {
       <main>
         {entryElements}
       </main>
-
-
-
-
-
-
-
-
-
-
-
-
 
     </>
   )

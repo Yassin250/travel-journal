@@ -1,4 +1,5 @@
 import React from "react";
+import marker from '../assets/marker.png';
 
 export default function Entry(props) {
     console.log(props)
@@ -9,7 +10,7 @@ export default function Entry(props) {
                 />
             </div>
             <div className="info-container">
-                <img className="marker" src="../images/marker.png" alt="map marker icon"
+                <img className="marker" src={marker} alt="map marker icon"
                 />
                 <span className="country">{props.country}</span>
                 <a href={props.googleMapsLink} target="_blank">View on Google Maps</a>
